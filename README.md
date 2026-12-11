@@ -1,6 +1,6 @@
 ## About Me
 
-### I do cybersecurity stuff, competitive programming, and the occasional AI app development
+### I do cybersecurity stuff, competitive programming, and the occasional ML app development
 
 #### Sometimes under the aliases `breaks` or `nfisch` on other platforms
 
